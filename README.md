@@ -8,10 +8,9 @@
 
 ## Projects
 
-- **UoScholar** (2024): 서울시립대 공지 자동 수집 및 LLM 키워드 검색 챗봇. 크롤러·적재·검색 API 담당 ([코드](https://github.com/ALOC-dev/3rd-project-uoScholar-AI))
-- **UoScholar — 시누공** (2025): 서울시립대 공지 멀티모달 요약 및 RAG 챗봇. 크롤링·요약 및 RAG 파이프라인 담당 ([코드](https://github.com/ALOC-dev/4th-project-uoScholar-AI))
+- **UoScholar** (2024): 서울시립대 공지 자동 수집 및 LLM 키워드 검색 챗봇. 크롤러·적재·검색 API 및 GitHub Actions 일배치 자동화 담당 ([코드](https://github.com/ALOC-dev/3rd-project-uoScholar-AI))
+- **UoScholar — 시누공** (2025): 서울시립대 공지 멀티모달 요약 및 RAG 챗봇. 크롤링·요약·RAG 파이프라인 및 GitHub Actions 스케줄링·연쇄 인덱싱·GHCR 배포 자동화 담당 ([코드](https://github.com/ALOC-dev/4th-project-uoScholar-AI))
 - **no-dept** (2026): PR마다 퀴즈로 코드 이해도를 검증하는 GitHub App. 비동기 이벤트 파이프라인·보안 검증 담당 ([전체](https://github.com/no-dept) · [event-pipeline](https://github.com/no-dept/event-pipeline))
-
 ---
 
 ## Research
@@ -43,6 +42,7 @@
 
 **Tools**  
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 
 ---
 
