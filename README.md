@@ -2,15 +2,15 @@
 
 - 서울시립대학교 컴퓨터과학부
 - **백엔드 · 머신러닝 · MLOps** 분야에서 안정적인 비동기 파이프라인과 데이터 처리 시스템 설계에 관심이 있습니다.
-- 2026 겨울학기(WS) 오스트리아 교환학생
+- 2026 WS 오스트리아 교환학생
 
 ---
 
 ## Projects
 
-- **no-dept** (2026): PR마다 퀴즈로 코드 이해도를 검증하는 GitHub App. 비동기 이벤트 파이프라인·보안 검증 담당 ([전체](https://github.com/no-dept) · [event-pipeline](https://github.com/no-dept/event-pipeline))
-- **UoScholar — 시누공** (2025): 서울시립대 공지 멀티모달 요약 및 RAG 챗봇. 크롤링·요약 및 RAG 파이프라인 담당 ([코드](https://github.com/ALOC-dev/4th-project-uoScholar-AI))
 - **UoScholar** (2024): 서울시립대 공지 자동 수집 및 LLM 키워드 검색 챗봇. 크롤러·적재·검색 API 담당 ([코드](https://github.com/ALOC-dev/3rd-project-uoScholar-AI))
+- **UoScholar — 시누공** (2025): 서울시립대 공지 멀티모달 요약 및 RAG 챗봇. 크롤링·요약 및 RAG 파이프라인 담당 ([코드](https://github.com/ALOC-dev/4th-project-uoScholar-AI))
+- **no-dept** (2026): PR마다 퀴즈로 코드 이해도를 검증하는 GitHub App. 비동기 이벤트 파이프라인·보안 검증 담당 ([전체](https://github.com/no-dept) · [event-pipeline](https://github.com/no-dept/event-pipeline))
 
 ---
 
@@ -25,8 +25,6 @@
 **Languages & Backend**  
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=for-the-badge&logo=pydantic&logoColor=white)
 
 **Cloud · Infra · DB**  
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge)
@@ -40,6 +38,7 @@
 **Data & ML**  
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
 ![LightGBM](https://img.shields.io/badge/LightGBM-02569B?style=for-the-badge)
+![XGBoost](https://img.shields.io/badge/XGBoost-189AB4?style=for-the-badge)
 ![SAS](https://img.shields.io/badge/SAS-0076CE?style=for-the-badge)
 
 **Tools**  
