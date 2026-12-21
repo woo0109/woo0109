@@ -11,11 +11,19 @@
 - **UoScholar** (2024): 서울시립대 공지 자동 수집 및 LLM 키워드 검색 챗봇. 크롤러·적재·검색 API 및 GitHub Actions 일배치 자동화 담당 ([코드](https://github.com/ALOC-dev/3rd-project-uoScholar-AI))
 - **UoScholar — 시누공** (2025): 서울시립대 공지 멀티모달 요약 및 RAG 챗봇. 크롤링·요약·RAG 파이프라인 및 GitHub Actions 스케줄링·연쇄 인덱싱·GHCR 배포 자동화 담당 ([코드](https://github.com/ALOC-dev/4th-project-uoScholar-AI))
 - **no-dept** (2026): PR마다 퀴즈로 코드 이해도를 검증하는 GitHub App. 비동기 이벤트 파이프라인·보안 검증 담당 ([전체](https://github.com/no-dept) · [event-pipeline](https://github.com/no-dept/event-pipeline))
+
 ---
 
 ## Research
 
 - **경희대학교 연구실 ML 논문** (2026): 한국 환자 데이터 기반 통풍(Gout) 예측 모델 학습 및 일본·영국 외부 검증 (SAS 전처리 · Python 모델링)
+
+---
+
+## Awards
+
+- **2025학년도 서울시립대학교 컴퓨터과학부 셈틀제(학술 대회) 금상** (2025) — 시누공 (UoScholar)
+- **42서울x서울시립대학교 수요기반 해커톤 우수상** (2025) — 재단법인 이노베이션아카데미 학장상
 
 ---
 
